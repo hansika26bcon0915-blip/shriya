@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open When... | 22 Months of You &amp; Me ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="ambient-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-heart">♡</span>
+        <span>22 Months</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        ☰ Menu
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">🏡 Home</a></li>
+        <li><a href="story.html">📖 Our Story</a></li>
+        <li><a href="reasons.html">💝 22 Reasons</a></li>
+        <li><a href="memories.html">📸 Memories</a></li>
+        <li><a href="letters.html" class="active">✉️ Letters</a></li>
+        <li><a href="letter-for-sri.html">🎀 For Sri</a></li>
+        <li><a href="exams.html">📚 Exam Wishes</a></li>
+        <li><a href="surprise.html">🎁 Surprise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <header class="page-header">
+      <div class="page-badge">✉️ Chapter Four · Open When Envelopes</div>
+      <h1 class="page-title">Little Letters for Little Moments</h1>
+      <p class="page-subtitle">
+        Whenever you need a pocket-sized hug or a reminder of how much you matter, click an envelope below ♡
+      </p>
+    </header>
+
+    <section class="envelopes-grid" aria-label="Open When envelopes">
+      <!-- Envelope 1 -->
+      <button
+        type="button"
+        class="envelope-card"
+        data-letter-target="letter-miss-me"
+        data-letter-title="Open When You Miss Me ♡"
+      >
+        <div class="envelope-visual env-pink">
+          <span class="envelope-stamp" aria-hidden="true">🌸</span>
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-seal" aria-hidden="true">♡</div>
+        </div>
+        <h2 class="envelope-title">Open When You Miss Me</h2>
+        <p class="envelope-sub">Tap to unseal &amp; read 💌</p>
+      </button>
+
+      <!-- Envelope 2 -->
+      <button
+        type="button"
+        class="envelope-card"
+        data-letter-target="letter-smile"
+        data-letter-title="Open When You Need a Smile ✨"
+      >
+        <div class="envelope-visual env-blue">
+          <span class="envelope-stamp" aria-hidden="true">⭐</span>
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-seal" aria-hidden="true">♡</div>
+        </div>
+        <h2 class="envelope-title">Open When You Need a Smile</h2>
+        <p class="envelope-sub">Tap to unseal &amp; read 💌</p>
+      </button>
+
+      <!-- Envelope 3 -->
+      <button
+        type="button"
+        class="envelope-card"
+        data-letter-target="letter-bad-day"
+        data-letter-title="Open When You're Having a Bad Day 🧸"
+      >
+        <div class="envelope-visual env-lavender">
+          <span class="envelope-stamp" aria-hidden="true">☁️</span>
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-seal" aria-hidden="true">♡</div>
+        </div>
+        <h2 class="envelope-title">Open When You're Having a Bad Day</h2>
+        <p class="envelope-sub">Tap to unseal &amp; read 💌</p>
+      </button>
+
+      <!-- Envelope 4 -->
+      <button
+        type="button"
+        class="envelope-card"
+        data-letter-target="letter-motivation"
+        data-letter-title="Open When You Need a Little Motivation 🌷"
+      >
+        <div class="envelope-visual env-peach">
+          <span class="envelope-stamp" aria-hidden="true">🎀</span>
+          <div class="envelope-flap"></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-seal" aria-hidden="true">♡</div>
+        </div>
+        <h2 class="envelope-title">Open When You Need a Little Motivation</h2>
+        <p class="envelope-sub">Tap to unseal &amp; read 💌</p>
+      </button>
+    </section>
+
+    <!-- Hidden Editable Letter Contents -->
+    <!-- LETTER 1: Open When You Miss Me -->
+    <template id="letter-miss-me">
+      <p>Dear Sri,</p>
+      <p>haha waise to you dont need to miss me i am always there for you and with you everytime. i lovee youu so much baccha thankyou foralways being there for me and promise m bhi aise hi rhungi hamesha aapke sath muawhhhhh lotsss off huggiess and kissesss babyyyy ♡</p>
+    </template>
+
+    <!-- LETTER 2: Open When You Need a Smile -->
+    <template id="letter-smile">
+      <p>Hey Baccha,</p>
+      <p>such a pyara sa baccha you are tujhe to dekhke hi smile aajaye kisiko pr agar tujhe smile karani h to i would say apna chehra dekhlo khihkihkhi ♡</p>
+    </template>
+
+    <!-- LETTER 3: Open When You're Having a Bad Day -->
+    <template id="letter-bad-day">
+      <p>My Baby,</p>
+      <p>aww baby whenever it feels like your having a bad day just call me yayayyaya we'll do bhot sari baate and everything will be alr again okyy naa? ♡</p>
+    </template>
+
+    <!-- LETTER 4: Open When You Need a Little Motivation -->
+    <template id="letter-motivation">
+      <p>Hey Baby,</p>
+      <p>bby im so proud of you jis tarah se aap mehnat krrhe ho ik aapka exam aacha jayega or jaisa bhi jaye waise to acha hi jayega pr fir bhi idc the main thing is ki tune kitni jyada mehnat ki h khair ye sab chhodo and ALL THE VERY VERY BESTTTT BABY FOR EVERYTHING ♡</p>
+    </template>
+
+    <div class="page-actions">
+      <a href="memories.html" class="btn-secondary">← Our Memory Lane</a>
+      <a href="letter-for-sri.html" class="btn-pastel">Read Your Special Letter ♡</a>
+    </div>
+  </main>
+
+  <!-- Letter Paper Modal -->
+  <div class="letter-modal" id="letter-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="letter-modal-title">
+    <div class="letter-sheet">
+      <button type="button" class="lightbox-close" id="letter-modal-close" aria-label="Close letter">×</button>
+      <h3 id="letter-modal-title"></h3>
+      <div class="letter-sheet-body" id="letter-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    22 Months of You &amp; Me · Little notes tucked away just for you ♡
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

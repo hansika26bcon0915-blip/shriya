@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+  <!-- Ears -->
+  <circle cx="38" cy="38" r="16" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <circle cx="38" cy="38" r="8" fill="#FFB3C6"/>
+  <circle cx="102" cy="38" r="16" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <circle cx="102" cy="38" r="8" fill="#FFB3C6"/>
+  <!-- Body -->
+  <ellipse cx="70" cy="105" rx="32" ry="26" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <ellipse cx="70" cy="108" rx="18" ry="15" fill="#FFF3E6"/>
+  <!-- Head -->
+  <ellipse cx="70" cy="60" rx="36" ry="30" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <!-- Snout -->
+  <ellipse cx="70" cy="66" rx="14" ry="11" fill="#FFF3E6"/>
+  <ellipse cx="70" cy="62" rx="5" ry="3.5" fill="#6E4E42"/>
+  <path d="M64 69C66 73 74 73 76 69" stroke="#6E4E42" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Eyes & Cheeks -->
+  <circle cx="55" cy="54" r="3.8" fill="#4A3531"/>
+  <circle cx="85" cy="54" r="3.8" fill="#4A3531"/>
+  <circle cx="53.5" cy="52.5" r="1.2" fill="#FFFFFF"/>
+  <circle cx="83.5" cy="52.5" r="1.2" fill="#FFFFFF"/>
+  <ellipse cx="47" cy="63" rx="6" ry="3.5" fill="#FFB3C6" opacity="0.8"/>
+  <ellipse cx="93" cy="63" rx="6" ry="3.5" fill="#FFB3C6" opacity="0.8"/>
+  <!-- Paws holding heart -->
+  <circle cx="44" cy="96" r="10" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <circle cx="96" cy="96" r="10" fill="#E8C5A5" stroke="#6E4E42" stroke-width="3"/>
+  <path d="M70 112C70 112 52 100 52 89C52 83 57 79 62 79C66 79 69 81.5 70 84C71 81.5 74 79 78 79C83 79 88 83 88 89C88 100 70 112 70 112Z" fill="#FF8FAB" stroke="#6E4E42" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

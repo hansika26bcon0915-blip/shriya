@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Memory Lane | 22 Months of You &amp; Me ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="ambient-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-heart">♡</span>
+        <span>22 Months</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        ☰ Menu
+      </button>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="index.html">🏡 Home</a></li>
+        <li><a href="story.html">📖 Our Story</a></li>
+        <li><a href="reasons.html">💝 22 Reasons</a></li>
+        <li><a href="memories.html" class="active">📸 Memories</a></li>
+        <li><a href="letters.html">✉️ Letters</a></li>
+        <li><a href="letter-for-sri.html">🎀 For Sri</a></li>
+        <li><a href="exams.html">📚 Exam Wishes</a></li>
+        <li><a href="surprise.html">🎁 Surprise</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <header class="page-header">
+      <div class="page-badge">📸 Chapter Three · Digital Photo Album</div>
+      <h1 class="page-title">A Little Collection of You ♡</h1>
+      <p class="page-subtitle">
+        My favourite Polaroids tucked into our scrapbook — click any photograph to view it up close.
+      </p>
+    </header>
+
+    <section class="polaroid-gallery" aria-label="Photographs of Sri">
+      <!-- Photo 1: Sri's selfie -->
+      <article class="polaroid-card tilt-left" data-photo="true" data-caption="My Favourite Human ♡">
+        <span class="washi washi-pink washi-left" aria-hidden="true"></span>
+        <span class="washi washi-blue washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-selfie.jpg"
+            alt="Sri's selfie — My Favourite Human"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">📷</span>
+            <strong>Sri's Selfie</strong>
+            <span>Add Sri's selfie photo to display it here</span>
+            <code>assets/photos/sri-selfie.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">My Favourite Human ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">🌸</span>
+      </article>
+
+      <!-- Photo 2: Sri's seaside photograph -->
+      <article class="polaroid-card tilt-center" data-photo="true" data-caption="Little Moments, Big Smiles ♡">
+        <span class="washi washi-blue washi-left" aria-hidden="true"></span>
+        <span class="washi washi-pink washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-seaside.jpg"
+            alt="Sri by the seaside — Little Moments, Big Smiles"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">🌊</span>
+            <strong>Sri's Seaside Photo</strong>
+            <span>Add Sri's seaside photo to display it here</span>
+            <code>assets/photos/sri-seaside.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">Little Moments, Big Smiles ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">⭐</span>
+      </article>
+
+      <!-- Photo 3: Sri's childhood photograph -->
+      <article class="polaroid-card tilt-right" data-photo="true" data-caption="Always You ♡">
+        <span class="washi washi-pink washi-left" aria-hidden="true"></span>
+        <span class="washi washi-blue washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-childhood.jpg"
+            alt="Sri's childhood photograph — Always You"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">🧸</span>
+            <strong>Sri's Childhood Photo</strong>
+            <span>Add Sri's childhood photo to display it here</span>
+            <code>assets/photos/sri-childhood.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">Always You ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">🧸</span>
+      </article>
+
+      <!-- Photo 4: Sri on the hilltop -->
+      <article class="polaroid-card tilt-center" data-photo="true" data-caption="My Favourite View ♡">
+        <span class="washi washi-lavender washi-left" aria-hidden="true"></span>
+        <span class="washi washi-yellow washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-hilltop.jpg"
+            alt="Sri overlooking green hills — My Favourite View"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">🌿</span>
+            <strong>Sri's Hilltop Photo</strong>
+            <code>assets/photos/sri-hilltop.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">My Favourite View ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">✨</span>
+      </article>
+
+      <!-- Photo 5: Sri cozy selfie -->
+      <article class="polaroid-card tilt-right" data-photo="true" data-caption="Cutest Eyes Ever ♡">
+        <span class="washi washi-pink washi-left" aria-hidden="true"></span>
+        <span class="washi washi-lavender washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-cozy-selfie.jpg"
+            alt="Sri's cozy closeup selfie — Cutest Eyes Ever"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">🎀</span>
+            <strong>Sri's Cozy Selfie</strong>
+            <code>assets/photos/sri-cozy-selfie.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">Cutest Eyes Ever ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">💖</span>
+      </article>
+
+      <!-- Photo 6: Baby Sri -->
+      <article class="polaroid-card tilt-left" data-photo="true" data-caption="Little Sri, Big Heart ♡">
+        <span class="washi washi-blue washi-left" aria-hidden="true"></span>
+        <span class="washi washi-yellow washi-right" aria-hidden="true"></span>
+        <div class="polaroid-frame">
+          <img
+            src="assets/photos/sri-baby.jpg"
+            alt="Baby Sri in red shirt — Little Sri, Big Heart"
+            class="polaroid-img"
+            onerror="handleMissingPhoto(this)"
+          />
+          <div class="photo-fallback">
+            <span class="photo-fallback-icon">🍓</span>
+            <strong>Little Sri</strong>
+            <code>assets/photos/sri-baby.jpg</code>
+          </div>
+        </div>
+        <p class="polaroid-caption">Little Sri, Big Heart ♡</p>
+        <p class="polaroid-hint">✨ Tap photo to enlarge</p>
+        <span class="polaroid-deco" aria-hidden="true">🎀</span>
+      </article>
+    </section>
+
+    <section class="future-memories-box" aria-label="Future photo placeholders">
+      <h2>Some moments deserve to be kept forever.</h2>
+      <p>Empty Polaroid spaces reserved for our favourite photos together yet to come ♡</p>
+
+      <div class="future-grid">
+        <div class="future-polaroid" style="transform: rotate(-1.5deg);">
+          <span class="washi washi-lavender" style="top: -10px; left: 50%; transform: translateX(-50%);" aria-hidden="true"></span>
+          <div class="future-slot">
+            <span style="font-size: 1.9rem; margin-bottom: 6px;">📷</span>
+            <span>[Space reserved for our photo together #1]</span>
+          </div>
+          <p class="polaroid-caption" style="font-size: 1.35rem;">Our Future Frame ♡</p>
+        </div>
+
+        <div class="future-polaroid" style="transform: rotate(1.8deg);">
+          <span class="washi washi-yellow" style="top: -10px; left: 50%; transform: translateX(-50%);" aria-hidden="true"></span>
+          <div class="future-slot">
+            <span style="font-size: 1.9rem; margin-bottom: 6px;">🌷</span>
+            <span>[Space reserved for our photo together #2]</span>
+          </div>
+          <p class="polaroid-caption" style="font-size: 1.35rem;">Next Adventure Together ♡</p>
+        </div>
+
+        <div class="future-polaroid" style="transform: rotate(-1.2deg);">
+          <span class="washi washi-pink" style="top: -10px; left: 50%; transform: translateX(-50%);" aria-hidden="true"></span>
+          <div class="future-slot">
+            <span style="font-size: 1.9rem; margin-bottom: 6px;">✨</span>
+            <span>[Space reserved for our photo together #3]</span>
+          </div>
+          <p class="polaroid-caption" style="font-size: 1.35rem;">To Be Added Soon ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-actions">
+      <a href="reasons.html" class="btn-secondary">← 22 Reasons</a>
+      <a href="letters.html" class="btn-pastel">Open Little Letters ♡</a>
+    </div>
+  </main>
+
+  <!-- Click-to-enlarge Polaroid Lightbox -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-polaroid">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">×</button>
+      <img src="" alt="" id="lightbox-img" />
+      <p class="polaroid-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    22 Months of You &amp; Me · Keeping every smile safe ♡
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

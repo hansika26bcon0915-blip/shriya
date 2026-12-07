@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" fill="none">
+  <!-- Stack of pastel books -->
+  <rect x="20" y="76" width="84" height="22" rx="5" fill="#CFE8FF" stroke="#5A5363" stroke-width="2.8"/>
+  <path d="M28 83H86M28 90H72" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="28" y="54" width="76" height="22" rx="5" fill="#FFD6E0" stroke="#5A5363" stroke-width="2.8"/>
+  <path d="M36 62H88" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="24" y="32" width="70" height="22" rx="5" fill="#E6D9FF" stroke="#5A5363" stroke-width="2.8"/>
+  <circle cx="59" cy="43" r="4" fill="#FFF3B0"/>
+  <!-- Cute pencil -->
+  <g transform="rotate(-24 106 58)">
+    <rect x="98" y="22" width="14" height="66" rx="3" fill="#FFF3B0" stroke="#5A5363" stroke-width="2.6"/>
+    <rect x="98" y="22" width="14" height="12" rx="2" fill="#FFB3C6" stroke="#5A5363" stroke-width="2.6"/>
+    <polygon points="98,88 112,88 105,102" fill="#FFE0CC" stroke="#5A5363" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="102.5,96 107.5,96 105,102" fill="#5A5363"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M22 18L24 23L29 25L24 27L22 32L20 27L15 25L20 23Z" fill="#FFF3B0" stroke="#8A6D3B" stroke-width="1.5"/>
+</svg>
